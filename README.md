@@ -1,0 +1,1 @@
+# mashatel-images
