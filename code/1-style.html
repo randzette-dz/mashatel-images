@@ -13,6 +13,9 @@ body{overflow-x:clip!important}
 .mm i{font-style:italic}
 .mm a:focus-visible{outline:3px solid #8FC79A;outline-offset:3px}
 .mm section[id]{scroll-margin-top:83px}
+@container (max-width:1000px){.mm-months{grid-template-columns:repeat(4,minmax(0,1fr))!important}}
+@container (max-width:760px){.mm-photo{min-height:400px!important}}
+@container (max-width:600px){.mm-months{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @container (max-width:760px){.mm-nav{order:3;width:100%;justify-content:space-between;gap:8px!important;font-size:15px!important}.mm-head{padding-top:12px!important;padding-bottom:0!important;row-gap:2px!important}.mm-logo{height:42px!important}.mm section[id]{scroll-margin-top:104px}}
 .mm .m1{margin:0}
 .mm .m2{display:block;width:100%;aspect-ratio:1 / 1;object-fit:cover}
